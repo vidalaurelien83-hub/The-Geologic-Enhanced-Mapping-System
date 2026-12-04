@@ -1,0 +1,19 @@
+# Données (trop volumineuses pour Git, à télécharger depuis DrivenData)
+data/
+*.tif
+*.tiff
+
+# Environnements Python
+.venv/
+__pycache__/
+*.py[co]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sorties de modèles (poids, prédictions en cache, soumissions)
+models/
+submissions/
+*.pt
+*.pth
+*.npy

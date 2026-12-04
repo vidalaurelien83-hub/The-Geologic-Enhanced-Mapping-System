@@ -1,0 +1,3 @@
+[submodule "reference_solution"]
+	path = reference_solution
+	url = https://github.com/drivendataorg/gems-prize-reference-solution.git
