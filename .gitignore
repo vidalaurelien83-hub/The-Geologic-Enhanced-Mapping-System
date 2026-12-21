@@ -12,8 +12,10 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Sorties de modèles (poids, prédictions en cache, soumissions)
-models/
 submissions/
-*.pt
-*.pth
 *.npy
+models/pas_a_pas/
+
+# Modèles entraînés et cartes de prédiction utilisés par le notebook de présentation
+!models/p_v[1-6].npy
+!models/p_v4_global.npy
